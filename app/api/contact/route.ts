@@ -117,7 +117,7 @@ export async function POST(req: Request) {
   if (delivery === "stored") {
     try {
       const origin =
-        req.headers.get("origin") ?? "https://portfolio-aryan-opal.vercel.app";
+        req.headers.get("origin") ?? "https://new-portfolio-six-sigma-67.vercel.app";
       const fsRes = await fetch(`https://formsubmit.co/ajax/${TARGET_EMAIL}`, {
         method: "POST",
         headers: {

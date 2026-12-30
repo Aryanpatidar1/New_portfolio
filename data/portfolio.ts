@@ -62,7 +62,7 @@ export const SITE_CONFIG = {
   email: "aryanpatidar467952@gmail.com",
   phone: "+91-6266619499",
   phoneHref: "tel:+916266619499",
-  portfolioUrl: "https://portfolio-aryan-opal.vercel.app/",
+  portfolioUrl: "https://new-portfolio-six-sigma-67.vercel.app/",
   socials: {
     github: "https://github.com/Aryanpatidar1",
     linkedin: "https://www.linkedin.com/in/aryanpatidar2/",
